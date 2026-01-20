@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advice Generator</title>
+
+  <!-- Font close to the original (Manrope-like system fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <div class="card">
+    <div id="advice-id" class="label">ADVICE #1</div>
+
+    <div id="advice" class="advice">
+      “Start before you feel ready.”
+    </div>
+
+    <div class="divider">
+      <div class="pause"></div>
+    </div>
+
+    <button class="dice-btn" onclick="newAdvice()">
+      <div class="dice">
+        <span class="dot"></span>
+        <span class="dot hidden"></span>
+        <span class="dot"></span>
+        <span class="dot hidden"></span>
+        <span class="dot"></span>
+        <span class="dot hidden"></span>
+        <span class="dot"></span>
+        <span class="dot hidden"></span>
+        <span class="dot"></span>
+      </div>
+    </button>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>

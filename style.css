@@ -1,0 +1,119 @@
+:root {
+  --dark-blue: #1f2632;
+  --card-blue: #323a49;
+  --text: #cee3e9;
+  --muted: #4f5d74;
+  --neon: #52ffa8;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Manrope', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #273043, var(--dark-blue));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+}
+
+.card {
+  background: var(--card-blue);
+  width: min(92%, 540px);
+  padding: 3rem 2.5rem 4rem;
+  border-radius: 16px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 25px 60px rgba(0,0,0,.45);
+}
+
+.label {
+  color: var(--neon);
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  margin-bottom: 1.5rem;
+}
+
+.advice {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  font-weight: 800;
+  margin-bottom: 2.5rem;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--muted);
+  opacity: 0.6;
+}
+
+.pause {
+  width: 6px;
+  height: 14px;
+  background: var(--text);
+  border-radius: 3px;
+  position: relative;
+}
+
+.pause::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  width: 6px;
+  height: 14px;
+  background: var(--text);
+  border-radius: 3px;
+}
+
+.dice-btn {
+  position: absolute;
+  left: 50%;
+  bottom: -28px;
+  transform: translateX(-50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: var(--neon);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 0 35px rgba(82,255,168,.8);
+}
+
+.dice {
+  width: 20px;
+  height: 20px;
+  background: #004d2a;
+  border-radius: 4px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 2px;
+  padding: 3px;
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  background: var(--neon);
+  border-radius: 50%;
+}
+
+.dot.hidden {
+  visibility: hidden;
+}
